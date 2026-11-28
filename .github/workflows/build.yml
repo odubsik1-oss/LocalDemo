@@ -29,5 +29,5 @@ jobs:
         with:
           name: LocalDemo-APK
           path: ${{ steps.buildozer.outputs.filename }}
-          if-no-files-found:
-          error
+          if-no-files-found
+          : error
